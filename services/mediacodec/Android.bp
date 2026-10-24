@@ -89,18 +89,13 @@ cc_binary {
     ],
 
     runtime_libs: [
-        "libstagefright_soft_aacdec",
-        "libstagefright_soft_aacenc",
         "libstagefright_soft_amrdec",
         "libstagefright_soft_amrnbenc",
         "libstagefright_soft_amrwbenc",
-        "libstagefright_soft_avcdec",
-        "libstagefright_soft_avcenc",
         "libstagefright_soft_flacdec",
         "libstagefright_soft_flacenc",
         "libstagefright_soft_g711dec",
         "libstagefright_soft_gsmdec",
-        "libstagefright_soft_hevcdec",
         "libstagefright_soft_mp3dec",
         "libstagefright_soft_mpeg2dec",
         "libstagefright_soft_mpeg4dec",

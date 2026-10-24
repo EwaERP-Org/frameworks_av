@@ -1054,16 +1054,12 @@ C2PlatformComponentStore::C2PlatformComponentStore()
     };
 
     // TODO: move this also into a .so so it can be updated
-    emplace("libcodec2_soft_aacdec.so");
-    emplace("libcodec2_soft_aacenc.so");
     emplace("libcodec2_soft_amrnbdec.so");
     emplace("libcodec2_soft_amrnbenc.so");
     emplace("libcodec2_soft_amrwbdec.so");
     emplace("libcodec2_soft_amrwbenc.so");
     //emplace("libcodec2_soft_av1dec_aom.so"); // deprecated for the gav1 implementation
     emplace("libcodec2_soft_av1dec_gav1.so");
-    emplace("libcodec2_soft_avcdec.so");
-    emplace("libcodec2_soft_avcenc.so");
     emplace("libcodec2_soft_flacdec.so");
     emplace("libcodec2_soft_flacenc.so");
     emplace("libcodec2_soft_g711alawdec.so");
@@ -1071,8 +1067,6 @@ C2PlatformComponentStore::C2PlatformComponentStore()
     emplace("libcodec2_soft_gsmdec.so");
     emplace("libcodec2_soft_h263dec.so");
     emplace("libcodec2_soft_h263enc.so");
-    emplace("libcodec2_soft_hevcdec.so");
-    emplace("libcodec2_soft_hevcenc.so");
     emplace("libcodec2_soft_mp3dec.so");
     emplace("libcodec2_soft_mpeg2dec.so");
     emplace("libcodec2_soft_mpeg4dec.so");
