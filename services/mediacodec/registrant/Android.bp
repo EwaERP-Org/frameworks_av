@@ -1,3 +1,7 @@
+// Modified by EWA ERP, 2026-10:
+//  - Do not ship AAC, H.264 (AVC) and HEVC software codecs
+//  - Do not ship MPEG-4 Part 2, H.263, MPEG-2 and AMR software codecs
+
 cc_library_shared {
     name: "libmedia_codecserviceregistrant",
     vendor_available: true,

@@ -14,6 +14,10 @@
  * limitations under the License.
  */
 
+// Modified by EWA ERP, 2026-10:
+//  - Do not ship AAC, H.264 (AVC) and HEVC software codecs
+//  - Do not ship MPEG-4 Part 2, H.263, MPEG-2 and AMR software codecs
+
 #define LOG_TAG "C2Store"
 #define LOG_NDEBUG 0
 #include <utils/Log.h>

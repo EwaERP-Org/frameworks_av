@@ -14,6 +14,8 @@
      limitations under the License.
 -->
 
+<!-- Modified by EWA ERP, 2026-10: Do not ship MPEG-4 Part 2, H.263, MPEG-2 and AMR software codecs. -->
+
 <Included>
     <Decoders>
     </Decoders>
